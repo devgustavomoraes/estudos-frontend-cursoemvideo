@@ -1,0 +1,63 @@
+@charset "UTF-8";
+
+* {
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html, body {
+    height: 100vh; /* View height */
+    width: 100vw; /* View width */
+    background-color: black;
+}
+
+body {
+    background: url(../imagens/fundo-madeira.jpg) no-repeat top center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+main {
+    position: relative;
+    height: 100vh; 
+    width: 100vw; 
+}
+
+section#telefone {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    height: 627px; /* Altura da imagem do iphone */
+    width: 311px; /* Largura da imagem do iphone */
+    background-image: url(../imagens/frame-iphone.png);
+}
+
+iframe#tela {
+    position: absolute;
+    top: 79px; /* A partir do canto da imagem do Iphone */
+    left: 21px;
+    width: 265px;
+    height: 469px;
+}
+
+section#redes-sociais {
+    text-align: right;
+}
+
+section#redes-sociais img { /* ou a > img { */
+    width: 50px; /* Já diminui a altura automaticamente */
+    margin: 10px;
+    border-radius: 50%;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.400);
+    box-sizing: border-box;
+}
+
+section#redes-sociais img:hover {
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    transform: translate(-3px, -3px);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.623);
+    transition: transform .3s;
+}

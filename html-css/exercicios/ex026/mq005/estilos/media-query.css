@@ -1,0 +1,33 @@
+@charset "UTF-8";
+
+/* Typical Device Breakpoints
+------------------------------
+Pequenas Telas e Celular: até 480px
+Tablet e Foldables: 481px - 1024px
+Desktop e Laptops:  1025px - 1600px
+TV e Monitores Ultra-Wide:  1601px em diante
+*/
+
+/* 
+- Vamos definir que tamanhos acima de 481px vão ser menu normal.
+- Não precisamos criar um @media para cada tipo de tela nesse caso.
+*/
+
+@media screen and (min-width: 481px) {
+    span#burguer {
+        display: none;
+    }
+
+    menu {
+        display: block;
+    }
+
+    menu > ul > li {
+        display: inline-block;
+    }
+
+    main {
+        max-width: 800px; /* Valor referente ao tamanho mínimo para telas de tablet e maiores. (Verificar tamanhos) */
+    }
+}
+
